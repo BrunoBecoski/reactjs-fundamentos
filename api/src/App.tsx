@@ -9,11 +9,11 @@ const queryClient = new QueryClient();
 function App() {
   return (
     <QueryClientProvider client={queryClient}>
-      <UserInfo />
-      <hr />
-      <UserNewForm />
-      <hr />
-      <UsersList />
+      <div className="flex flex-row items-start gap-5">
+        <UserInfo />
+        <UserNewForm />
+        <UsersList />
+      </div>
     </QueryClientProvider>
   );
 }

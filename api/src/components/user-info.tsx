@@ -14,9 +14,17 @@ export default function UserInfo() {
   }
 
   return (
-    <ul>
-      <li>Nome: {user?.name}</li>
-      <li>Username (id): {user?.id}</li>
+    <ul className="space-y-4 text-center bg-(--background) shadow-(--shadow) rounded-2xl p-14 w-fit mx-auto mb-20">
+      <li>
+        <i className="text-xl">
+          Nome: <b>{user?.name}</b>
+        </i>
+      </li>
+      <li>
+        <i className="text-xl">
+          Username (id): <b>{user?.id}</b>
+        </i>
+      </li>
     </ul>
   );
 }

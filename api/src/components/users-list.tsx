@@ -8,10 +8,12 @@ function UsersList() {
   }
 
   return (
-    <ul>
+    <ul className="space-y-4 text-center bg-(--background) shadow-(--shadow) rounded-2xl p-14 w-fit mx-auto mb-20">
       {users.map((user) => (
         <li key={user.id}>
-          Nome: {user.name} / Username: {user.id}
+          <i className="text-xl">
+            Nome: <b>{user.name}</b> / Username: <b>{user.id}</b>
+          </i>
         </li>
       ))}
     </ul>
